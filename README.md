@@ -1,4 +1,4 @@
-# Sarafadeen Ibrahim Ayomide
+# Sarafadeen Ibrahim
 
 **DevRel Engineer · Solutions / Forward Deployed Engineer · Technical Content Engineer**
 Remote (EMEA / UTC+1) · [LinkedIn](https://www.linkedin.com/in/sarafadeen-ibrahim) · `sarafadeenibrahim70@gmail.com`
